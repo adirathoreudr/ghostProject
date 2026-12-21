@@ -40,10 +40,6 @@ Ghost:
 4. Generates a response styled after an elite sales coach
 5. **Speaks the response back in the rep's own cloned voice** through the call
 
-The prospect hears no gap. No robot. No fumble. Just the rep handling it perfectly.
-
-**Ghost was never there.**
-
 ---
 
 ## Demo
@@ -53,8 +49,6 @@ The prospect hears no gap. No robot. No fumble. Just the rep handling it perfect
 > Rep holds SPACE → releases →
 >
 > Ghost responds in rep's voice: *"That tells me the value isn't fully clear yet. Let me ask — what would it be worth to you if this solved the problem in 30 days?"*
->
-> Prospect never knew.
 
 ---
 
